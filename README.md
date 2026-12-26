@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Anjani%20Modina&fontSize=50&fontColor=ffffff" width="100%" alt="Anjani Modina" />
 
 <!-- Edit the typing lines below (use + for spaces, ; between lines) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;Java+%7C+JavaScript+%7C+SQL;Fast+Learner+and+Self-Motivated" alt="Typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;Java+%7C+CSS+%7C+SQL;Fast+Learner+and+Self-Motivated" alt="Typing banner" />
 
 **V L Satya Sai Bhavani Anjani Modina** · 📍 Eluru, Andhra Pradesh, India
 
